@@ -1,0 +1,5 @@
+.DS_Store
+.netlify/plugins/
+.netlify/functions/
+.netlify/functions-internal/
+qr_code.png
